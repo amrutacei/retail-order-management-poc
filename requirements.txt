@@ -1,0 +1,4 @@
+# Retail Order Management POC - Python dependencies.
+# Core business logic uses only the Python standard library.
+# Test dependencies:
+pytest>=7.4.0

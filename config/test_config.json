@@ -1,0 +1,13 @@
+{
+  "test_runner": "pytest",
+  "junit_xml": "reports/junit.xml",
+  "baseline_test_dir": "tests",
+  "approved_artifact_extensions": [".py", ".txt", ".json", ".cfg", ".ini", ".md"],
+  "max_artifact_size_mb": 10,
+  "databricks": {
+    "catalog": "main",
+    "schema": "poc",
+    "volume": "test_artifacts",
+    "results_table": "main.poc.test_execution_results"
+  }
+}
